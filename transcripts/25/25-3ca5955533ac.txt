@@ -739,10 +739,16 @@ please press star 1-1
 0:14:57.2 --> 0:14:58.3
 to get into the queue.
 
-0:15:00.5 --> 0:15:01.0
+0:15:00.4 --> 0:15:01.5
+The line isn't open.
+
+0:15:03.2 --> 0:15:03.7
 Hello?
 
-0:15:01.0 --> 0:15:11.0
+0:15:05.0 --> 0:15:06.7
+Go ahead, your line is open, we can hear you.
+
+0:15:08.5 --> 0:15:11.0
 Yes, so I've got a question
 
 0:15:11.0 --> 0:15:13.1
@@ -860,7 +866,7 @@ in other income.
 So this is cash income from the treasury
 
 0:16:42.2 --> 0:16:48.5
-and is casual income from the Bitcoin
+and is cash flow income from the Bitcoin
 
 0:16:48.5 --> 0:16:50.6
 and not operating income from the food business.

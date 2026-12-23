@@ -220,8 +220,20 @@ well, not too much. I think that's a measured allocation where for our model por
 0:08:51.2 --> 0:08:58.3
 when Bitcoin got crushed, yeah, it stunk, but it's 6% of our portfolio. It's not that big a deal.
 
-0:09:12.7 --> 0:09:21.4
-with privacy and security at the core. Buy, store, send, and exchange Bitcoin without trusting a
+0:08:58.5 --> 0:09:01.0
+This episode is brought to you by CakeWallet.
+
+0:09:01.2 --> 0:09:03.9
+The promise of Bitcoin is true ownership.
+
+0:09:03.9 --> 0:09:08.2
+But if you don't control your keys, you don't fully control your Bitcoin.
+
+0:09:08.6 --> 0:09:15.4
+CakeWallet is an open source, non-custodial wallet built with privacy and security at the core.
+
+0:09:15.5 --> 0:09:21.4
+Buy, store, send, and exchange Bitcoin without trusting a
 
 0:09:21.4 --> 0:09:26.7
 third party with your funds. Get started at cakewallet.com slash install.
